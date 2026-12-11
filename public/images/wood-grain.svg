@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="400" viewBox="0 0 400 400">
+  <defs>
+    <pattern id="grain" width="200" height="200" patternUnits="userSpaceOnUse">
+      <path d="M0 50 Q50 45 100 50 T200 50" fill="none" stroke="#B8860B" stroke-width="0.5" opacity="0.3"/>
+      <path d="M0 70 Q60 63 120 70 T200 68" fill="none" stroke="#B8860B" stroke-width="0.4" opacity="0.2"/>
+      <path d="M0 100 Q40 95 80 100 T200 98" fill="none" stroke="#B8860B" stroke-width="0.6" opacity="0.25"/>
+      <path d="M0 130 Q70 125 140 132 T200 128" fill="none" stroke="#B8860B" stroke-width="0.3" opacity="0.2"/>
+      <path d="M0 160 Q50 155 100 160 T200 158" fill="none" stroke="#B8860B" stroke-width="0.5" opacity="0.3"/>
+      <path d="M0 185 Q45 180 90 186 T200 183" fill="none" stroke="#B8860B" stroke-width="0.4" opacity="0.15"/>
+    </pattern>
+  </defs>
+  <rect width="400" height="400" fill="url(#grain)"/>
+</svg>

@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #2D5016;
+  --color-forest-light: #3D6B1E;
+  --color-forest-dark: #1E3A0E;
+  --color-amber: #B8860B;
+  --color-amber-light: #D4A017;
+  --color-cream: #FAF8F5;
+  --color-cream-dark: #F0EDE8;
+  --color-charcoal: #1A1A1A;
+  --color-rust: #A0522D;
+  --color-rust-light: #C06030;
+  --color-warm-gray: #6B6560;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  body {
+    @apply bg-cream text-charcoal antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button {
+    cursor: pointer;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-amber-light);
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .field {
+    @apply w-full rounded-xl border border-charcoal/20 bg-white px-4 py-3 text-base text-charcoal outline-none transition placeholder:text-warm-gray focus:border-forest focus:ring-1 focus:ring-forest;
+  }
+
+  /* Text written in content/*.mdx */
+  .prose {
+    @apply text-lg leading-relaxed text-warm-gray;
+  }
+  .prose > * + * {
+    @apply mt-5;
+  }
+  .prose h2 {
+    @apply mt-12 text-3xl font-bold text-charcoal;
+  }
+  .prose h3 {
+    @apply mt-8 text-xl font-semibold text-charcoal;
+  }
+  .prose a {
+    @apply font-medium text-forest underline underline-offset-4;
+  }
+  .prose strong {
+    @apply font-semibold text-charcoal;
+  }
+  .prose ul {
+    @apply list-disc space-y-2 pl-6;
+  }
+  .prose ol {
+    @apply list-decimal space-y-2 pl-6;
+  }
+  .prose img {
+    @apply rounded-2xl;
+  }
+  .prose blockquote {
+    @apply border-l-4 border-amber pl-5 italic;
+  }
+  .prose pre {
+    @apply overflow-x-auto rounded-xl bg-charcoal p-5 text-sm text-cream;
+  }
+}

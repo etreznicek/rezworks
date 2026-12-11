@@ -1,0 +1,40 @@
+<!doctype html>
+<!--
+  Netlify finds forms by scanning HTML files at deploy time, and it can't see the
+  React ones. This page is never shown. It only tells Netlify which forms and
+  fields exist, so keep it in step with src/components/ContactForm.tsx.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="robots" content="noindex" />
+    <title>Form definitions</title>
+  </head>
+  <body>
+    <form name="quote" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <input name="contact-method" />
+      <input name="trade" />
+      <textarea name="message"></textarea>
+      <input name="budget" />
+      <input name="timeline" />
+    </form>
+    <form name="ask-rez" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="trade" />
+      <textarea name="message"></textarea>
+    </form>
+    <form name="contact" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input name="bot-field" />
+      <input name="name" />
+      <input name="email" type="email" />
+      <input name="phone" type="tel" />
+      <textarea name="message"></textarea>
+    </form>
+  </body>
+</html>

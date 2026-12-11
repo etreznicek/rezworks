@@ -1,9 +1,15 @@
-_site
+# dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+next-env.d.ts
+
+# environment
+.env*
+
+# OS / editor
 .DS_Store
-*.sublime-project
-*.sublime-workspace
-codekit-config.json
-node_modules
-_asset_bundler_cache
-.sass-cache
-.jekyll-metadata
+Thumbs.db
+*.log
