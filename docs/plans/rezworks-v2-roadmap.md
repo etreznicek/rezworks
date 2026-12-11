@@ -57,7 +57,7 @@
 ## Phases
 
 ### Phase 1 — Foundation & launch
-> **Status 2026-12-11:** items 1 to 6 built. Item 7: `netlify.toml` is ready; deploy, domain and notifications wait on the Netlify account. Prices, some FAQ answers and a photo of Rez are still placeholders.
+> **Status 2026-12-11: launched at https://rezworks.us.** rez-works.com forwards to it. Form alerts go to email. Still to do from item 7: SMS alert, Google Sheet log, GA4 ID. Commission prices, some FAQ answers and a photo of Rez are still placeholders.
 1. `src/data/trades.ts` + content layer: `content/` MDX parsed at build (gray-matter + `next-mdx-remote/rsc`), typed loaders in `src/lib/content.ts`.
 2. Migrate 12 projects to MDX with `trades`; recategorize (e.g. signs/ornaments → Woodworking + 3D Printing & Making; garden planters → Garden & Homestead + Woodworking).
 3. Layout refresh: Home, About, Projects + detail, Navbar/Footer, `/works/[trade]` hubs.
