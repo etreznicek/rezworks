@@ -15,3 +15,16 @@
   from = "/shop"
   to = "/commissions"
   status = 301
+
+# One main address: everything else forwards to rezworks.us
+[[redirects]]
+  from = "https://rez-works.com/*"
+  to = "https://rezworks.us/:splat"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "https://www.rez-works.com/*"
+  to = "https://rezworks.us/:splat"
+  status = 301
+  force = true
