@@ -1,6 +1,6 @@
 export const site = {
   name: "RezWorks",
-  url: "https://rezworks.co",
+  url: "https://rezworks.us",
   owner: "Eric Reznicek",
   location: "Lincoln, Nebraska",
   serviceArea: "Lincoln, Nebraska and the surrounding area",

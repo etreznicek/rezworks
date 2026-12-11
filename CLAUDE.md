@@ -9,7 +9,7 @@ Portfolio, side-business leads and teaching, across every hobby. Decisions and p
 - **Content:** MDX files in `content/`, read at build time (`gray-matter` + `next-mdx-remote/rsc`)
 - **Animation:** Framer Motion (reveal on scroll) + Lenis (smooth scroll), both off for `prefers-reduced-motion`
 - **Fonts:** Playfair Display (headings) + Inter (body)
-- **Hosting:** Netlify (`netlify.toml`), domain rezworks.co
+- **Hosting:** Netlify (`netlify.toml`), domain rezworks.us
 - **Forms:** Netlify Forms
 - **Analytics:** GA4, only when `NEXT_PUBLIC_GA_ID` is set in Netlify, in production, after the visitor accepts
 

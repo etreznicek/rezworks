@@ -25,7 +25,7 @@
 |---|---|
 | Shop | **Replace `/shop` with `/commissions`**: made-to-order examples with **"starting at" prices** (Rez supplies numbers) + "Request this" → prefilled request form. |
 | Hosting | **Netlify** (drop the Vercel plan). |
-| Domain | **rezworks.co** (Rez owns it) → point at Netlify at launch. |
+| Domain | **rezworks.us** (Rez owns it) → point at Netlify at launch. |
 | Lead delivery | Netlify Forms → **email notification**; outgoing webhook → Zapier/Make → **SMS alert** + **Google Sheet log** (status column: new / quoted / done). |
 | Analytics | **GA4** (production only) + `generate_lead` event on form success; small cookie notice. |
 | Rollout | **Phased, launch early.** |
@@ -64,7 +64,7 @@
 4. `/contact` with Netlify Forms (static form stub in `public/__forms.html` so Netlify detects forms in a static export), success state, GA4 lead event. `/requests` → redirect.
 5. `/commissions` (prices from Rez), `/faq` + process steps + service area (on Contact/Commissions).
 6. SEO basics: per-page metadata, OG image, `sitemap.xml`, `robots.txt`, LocalBusiness JSON-LD (Lincoln, NE).
-7. `netlify.toml`, deploy, connect **rezworks.co**, email notification, Zapier/Make → SMS + Google Sheet.
+7. `netlify.toml`, deploy, connect **rezworks.us**, email notification, Zapier/Make → SMS + Google Sheet.
 
 ### Phase 2 — Show the work
 Gallery page (masonry, trade chips, lightbox w/ keyboard + swipe) · multi-photo project pages · before/after slider component · On the bench now (projects with `status: in-progress`) · dark mode toggle.
@@ -82,7 +82,7 @@ Gallery page (masonry, trade chips, lightbox w/ keyboard + swipe) · multi-photo
 - FAQ answers (deposits, turnaround, jobs you won't take, materials).
 - Email for Netlify form notifications; phone for SMS alerts (set in dashboards, not code).
 - GA4 property (or OK for Claude to walk you through creating one).
-- Netlify account + DNS access for rezworks.co.
+- Netlify account + DNS access for rezworks.us.
 
 ## Verification (each phase)
 - `npm run build` clean; page count grows as expected; no broken images.
